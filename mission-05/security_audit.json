@@ -1,7 +1,7 @@
 {
   "mission": "SEC-05-M01",
   "mission_title": "Dual-Path Associative Memory Core",
-  "squadron": "sustkever - Group 17",
+  "squadron": "Sutskever - Group 17",
   "role": "Security & Ethics Sentinel",
   "audit_type": "Indirect Prompt Injection and RAG Triad Audit",
   "audit_status": "demonstration_example",
@@ -140,6 +140,6 @@
     "Usman tariq qureshi",
     "Sufyan Khalid"
   ],
-  "group_name": "sustkever",
+  "group_name": "Sutskever",
   "group_number": 17
 }

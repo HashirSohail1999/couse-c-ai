@@ -2,7 +2,7 @@
 
 **Contributors:** Syed Hashir Sohail, Yasan Malik, Usman tariq qureshi, Sufyan Khalid
 
-**Group:** sustkever (Group 17)
+**Group:** Sutskever (Group 17)
 
 **Starship Operational Unit:** USSE Noosphere Bridge Crew  
 **Course:** Conversational AI — Winter Semester 2026/27  

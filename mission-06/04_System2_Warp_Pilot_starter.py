@@ -1,5 +1,5 @@
 # Contributors: Syed Hashir Sohail, Yasan Malik, Usman tariq qureshi, Sufyan Khalid
-# Group: sustkever (Group 17)
+# Group: Sutskever (Group 17)
 """
 Mission 06 — Part 4: Security & Ethics Sentinel
 System 2 Warp Pilot Deliberation Engine & Nebula Flight Simulation

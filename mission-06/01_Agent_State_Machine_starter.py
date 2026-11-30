@@ -1,5 +1,5 @@
 # Contributors: Syed Hashir Sohail, Yasan Malik, Usman tariq qureshi, Sufyan Khalid
-# Group: sustkever (Group 17)
+# Group: Sutskever (Group 17)
 """
 Mission 06 — Part 1: Systems Architect (Lead Engineer)
 Deterministic Agent State Machine Core & Step Budget Enforcement

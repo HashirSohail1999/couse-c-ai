@@ -1,5 +1,5 @@
 # Contributors: Syed Hashir Sohail, Yasan Malik, Usman tariq qureshi, Sufyan Khalid
-# Group: sustkever (Group 17)
+# Group: Sutskever (Group 17)
 """
 Mission 06 — Part 3: Data & Payload Specialist
 Infinite Loop Sentinel & State History Hashing

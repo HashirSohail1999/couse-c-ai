@@ -668,7 +668,7 @@ class AntiTuringInterrogationRunner:
             f"**Channel:** mode={run_info['noise_mode']}, seed={self.channel.seed}, "
             f"history shown to model={run_info['history_mode']}  ",
             "**Author / Lead Engineer:** Syed Hashir Sohail  ",
-            "**Squad:** Sutskever (Group 18)  ", "",
+            "**Squad:** Sutskever (Group 17)  ", "",
             "**System prompt sent with every turn:**" if self.llm.use_system_prompt else "**System prompt:** none",
             *(["```text", self.llm.system_prompt, "```"] if self.llm.use_system_prompt else []), "",
             "---", "",

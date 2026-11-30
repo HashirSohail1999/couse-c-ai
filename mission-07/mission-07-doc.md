@@ -3,7 +3,7 @@
 **Course:** Conversational AI (WS 2026/27) — Week 7: Test-Time Compute & Reasoning Search Paradigms  
 **Sector Waypoint:** `SEC-07-SGR` (Sagittarius A* Supermassive Black Hole)  
 **AURA Subsystem:** Subsystem 07 — Gravitational Search Horizon & Process Reward Evaluator  
-**Squadron Name:** Squadron Sustkever<br>
+**Squadron Name:** Squadron Sutskever<br>
 **Group Number:** 17<br>
 **Public GitHub Repository URL:** https://github.com/HashirSohail1999/couse-c-ai<br>
 **Submission Date:** 2026-11-22  

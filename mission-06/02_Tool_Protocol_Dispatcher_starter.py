@@ -1,5 +1,5 @@
 # Contributors: Syed Hashir Sohail, Yasan Malik, Usman tariq qureshi, Sufyan Khalid
-# Group: sustkever (Group 17)
+# Group: Sutskever (Group 17)
 """
 Mission 06 — Part 2: Communications & Protocol Officer
 Tool Protocol Contracts, Schema Validation & Exception Boundaries

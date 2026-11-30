@@ -1,6 +1,6 @@
 **Contributors:** Syed Hashir Sohail, Yasan Malik, Usman tariq qureshi, Sufyan Khalid
 
-**Group:** sustkever (Group 17)
+**Group:** Sutskever (Group 17)
 
 ## 1. Mission Objective
 

@@ -5,7 +5,7 @@ Hierarchical Navigable Small World (HNSW) Multi-Layer Vector Proximity Index
 
 Starship Operational Unit: USSE Noosphere Bridge Crew
 Contributors: Syed Hashir Sohail, Yasan Malik, Usman tariq qureshi, Sufyan Khalid
-Group: sustkever (Group 17)
+Group: Sutskever (Group 17)
 Sector: SEC-05-M01 (Crab Pulsar Remnant / Messier 1)
 Subsystem 05: Dual-Path Associative Memory Core
 

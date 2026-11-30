@@ -1,7 +1,7 @@
 # Mission 04: Project Summary and Results
 
 **Contributors:** Syed Hashir Sohail, Yasan Malik, Usman tariq qureshi, Sufyan Khalid  
-**Group:** sustkever (Group 17)  
+**Group:** Sutskever (Group 17)  
 **Course:** Conversational AI, Winter Semester 2026/27  
 **Prepared:** 2 November 2026
 

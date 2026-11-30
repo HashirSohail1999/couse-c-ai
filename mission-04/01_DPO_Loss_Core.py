@@ -4,7 +4,7 @@ Direct Preference Optimization (DPO) Loss Core & Log-Likelihood Extraction
 
 Starship Operational Unit: USSE Noosphere Bridge Crew
 Contributors: Syed Hashir Sohail, Yasan Malik, Usman tariq qureshi, Sufyan Khalid
-Group: sustkever (Group 17)
+Group: Sutskever (Group 17)
 Sector: SEC-04-ORI (Betelgeuse & Orion Molecular Cloud Complex)
 Subsystem 04: Plasma Ignition & Ethical Steering Core
 """

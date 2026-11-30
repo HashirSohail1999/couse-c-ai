@@ -1,5 +1,5 @@
 # Contributors: Syed Hashir Sohail, Yasan Malik, Usman tariq qureshi, Sufyan Khalid
-# Group: sustkever (Group 17)
+# Group: Sutskever (Group 17)
 """
 Mission 06 - Part 1: Systems Architect (Lead Engineer)
 Deterministic Agent State Machine Core & Step Budget Enforcement
@@ -7,7 +7,7 @@ Deterministic Agent State Machine Core & Step Budget Enforcement
 Starship Operational Unit: USSE Noosphere Bridge Crew
 Sector: SEC-06-CAR (Eta Carinae & Homunculus Nebula)
 Subsystem 06: Autonomous Warp State Machine & Deliberation Loop
-Officer: Syed Hashir Sohail - Squadron sustkever
+Officer: Syed Hashir Sohail - Squadron Sutskever
 
 AI assistance: Claude completed the starter and wrote the self-checks (author
 review not yet recorded; edit this line after you have reviewed the code).

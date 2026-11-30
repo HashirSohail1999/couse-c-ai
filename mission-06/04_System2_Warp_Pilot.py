@@ -1,12 +1,12 @@
 # Contributors: Syed Hashir Sohail, Yasan Malik, Usman tariq qureshi, Sufyan Khalid
-# Group: sustkever (Group 17)
+# Group: Sutskever (Group 17)
 
 """
 Mission 06 — Part 4: Security & Ethics Sentinel
 System 2 Warp Pilot, Cycle Detection & Emergency Halting
 
 Course: Conversational AI WS 2026/27
-Squadron: sustkever
+Squadron: Sutskever
 Sector: SEC-06-CAR
 
 Integrates:

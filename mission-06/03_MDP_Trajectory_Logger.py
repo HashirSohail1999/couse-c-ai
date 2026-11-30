@@ -1,5 +1,5 @@
 # Contributors: Syed Hashir Sohail, Yasan Malik, Usman tariq qureshi, Sufyan Khalid
-# Group: sustkever (Group 17)
+# Group: Sutskever (Group 17)
 """
 Mission 06 — Part 3: Data & Payload Specialist
 MDP Trajectory Logger & Empirical Return Evaluator
@@ -7,7 +7,7 @@ MDP Trajectory Logger & Empirical Return Evaluator
 Starship Operational Unit: USSE Noosphere Bridge Crew
 Sector: SEC-06-CAR (Eta Carinae & Homunculus Nebula)
 Subsystem 06: Autonomous Warp State Machine & Deliberation Loop
-Officer: Usman tariq qureshi — Squadron sustkever
+Officer: Usman tariq qureshi — Squadron Sutskever
 
 AI assistance: Claude drafted the implementation and the self-checks (author
 review not yet recorded; edit this line after you have reviewed the code).

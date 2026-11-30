@@ -2,7 +2,7 @@
 
 **Role:** Security & Ethics Sentinel / Ethical Navigator  
 **Author:** Yasan Malik  
-**Squad:** Sutskever (Group 18)  
+**Squad:** Sutskever (Group 17)  
 **Mission:** 02 — FST Dialogue Systems, Reasoning Evaluation & Noisy Channels  
 
 

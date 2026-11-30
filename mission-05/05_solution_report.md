@@ -2,7 +2,7 @@
 
 **Contributors:** Syed Hashir Sohail, Yasan Malik, Usman tariq qureshi, Sufyan Khalid
 
-**Group:** sustkever (Group 17)
+**Group:** Sutskever (Group 17)
 **Course:** Conversational AI, Winter Semester 2026/27  
 **Prepared:** 16 November 2026
 
@@ -187,4 +187,4 @@ The repository demonstrates HNSW indexing, BM25/RRF retrieval components, a subs
 
 Remaining work includes reconciling the notebook and saved HNSW run, recording a reproducible full-hybrid benchmark, obtaining Document C, independently reviewing AI-assigned audit verdicts, adding embedding-based detection, semantic grounding evaluation, and retrieval similarity scores to the security audit, and integrating Parts 2 through 4 into the notebook. Existing blank sign-off fields are not evidence of approval and have not been filled with invented signatures.
 
-The contributor identity throughout this mission is Syed Hashir Sohail, Yasan Malik, Usman tariq qureshi, and Sufyan Khalid, group sustkever, Group 17. Research-paper authors remain credited as sources. Existing AI-assistance disclosures are retained to describe how audit judgments were produced.
+The contributor identity throughout this mission is Syed Hashir Sohail, Yasan Malik, Usman tariq qureshi, and Sufyan Khalid, group Sutskever, Group 17. Research-paper authors remain credited as sources. Existing AI-assistance disclosures are retained to describe how audit judgments were produced.

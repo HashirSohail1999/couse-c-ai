@@ -2,7 +2,7 @@
 
 **Contributors:** Syed Hashir Sohail, Yasan Malik, Sufyan Khalid, Usman Tariq
 
-**Group:** sustkever (Group 17)
+**Group:** Sutskever (Group 17)
 
 **Course:** Conversational AI, Winter Semester 2026/27
 

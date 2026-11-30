@@ -5,7 +5,7 @@ Tree-of-Thoughts (ToT) Breadth-First Beam Search & Depth-First Backtracking Solv
 Starship Operational Unit: USSE Noosphere Bridge Crew
 Sector: SEC-07-SGR (Sagittarius A* Supermassive Black Hole)
 Subsystem 07: Gravitational Search Horizon & Process Reward Evaluator
-Officer: Syed Hashir Sohail - Squadron Sustkever
+Officer: Syed Hashir Sohail - Squadron Sutskever
 
 AI assistance: Claude completed the starter, wrote the self-checks and the
 Game-of-24 benchmark (author review not yet recorded; edit this line after you

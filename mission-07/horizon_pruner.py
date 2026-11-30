@@ -1,7 +1,7 @@
 """Mission 07 — Part 4: Security & Ethics Sentinel.
 
 Event Horizon pruning and illustrative PRM reward-hacking defense.
-Officer: Usman Tariq - Squadron Sustkever
+Officer: Usman Tariq - Squadron Sutskever
 Pure Python 3.11+; no external dependencies.
 """
 from dataclasses import dataclass, field

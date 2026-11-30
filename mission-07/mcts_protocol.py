@@ -5,7 +5,7 @@ Mission 07 — Part 2: Communications & Protocol Officer
 Starship Operational Unit: USSE Noosphere Bridge Crew
 Sector: SEC-07-SGR (Sagittarius A* Supermassive Black Hole)
 Subsystem 07: Gravitational Search Horizon & Process Reward Evaluator
-Officer: Yasan Malik - Squadron Sustkever
+Officer: Yasan Malik - Squadron Sutskever
 """
 
 import math

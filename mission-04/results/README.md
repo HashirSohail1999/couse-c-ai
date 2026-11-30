@@ -1,7 +1,7 @@
 # Mission 4, Part 3: length-bias evidence
 
 **Contributors:** Syed Hashir Sohail, Yasan Malik, Usman tariq qureshi, Sufyan Khalid  
-**Group:** sustkever (Group 17)
+**Group:** Sutskever (Group 17)
 
 These files are the evidence behind sections [2] to [4] of `../03_Length_Bias_and_SimPO.py`.
 The script reads `length_bias_scored_pairs.json` by default.

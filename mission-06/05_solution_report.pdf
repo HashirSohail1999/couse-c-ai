@@ -22,7 +22,7 @@ endobj
 stream
 0.10 0.24 0.35 rg BT /F2 19 Tf 48 780 Td (Mission 06: Solution Report) Tj ET
 0.12 0.14 0.17 rg BT /F1 10 Tf 48 748 Td (**Contributors:** Syed Hashir Sohail, Yasan Malik, Usman tariq qureshi, Sufyan Khalid) Tj ET
-0.12 0.14 0.17 rg BT /F1 10 Tf 48 727 Td (**Group:** sustkever \(Group 17\)) Tj ET
+0.12 0.14 0.17 rg BT /F1 10 Tf 48 727 Td (**Group:** Sutskever \(Group 17\)) Tj ET
 0.12 0.14 0.17 rg BT /F1 10 Tf 48 706 Td (**Course:** Conversational AI, Winter Semester 2026/27) Tj ET
 0.12 0.14 0.17 rg BT /F1 10 Tf 48 692 Td (**Prepared:** 16 November 2026) Tj ET
 0.10 0.24 0.35 rg BT /F2 14 Tf 48 663 Td (1. Objective and scope) Tj ET
@@ -63,7 +63,7 @@ stream
 0.12 0.14 0.17 rg BT /F1 10 Tf 48 97 Td (request. It stores the decision and resulting observation, logs the reward and next) Tj ET
 0.12 0.14 0.17 rg BT /F1 10 Tf 48 83 Td (environment state, then advances through OBSERVING and REFLECTING. A successful warp completes) Tj ET
 0.12 0.14 0.17 rg BT /F1 10 Tf 48 69 Td (the mission; a budget limit or security tripwire forces HALTED.) Tj ET
-0.40 0.45 0.50 rg BT /F1 8 Tf 48 28 Td (sustkever | Group 17 | Mission 06: Solution Report | Page 1) Tj ET
+0.40 0.45 0.50 rg BT /F1 8 Tf 48 28 Td (Sutskever | Group 17 | Mission 06: Solution Report | Page 1) Tj ET
 endstream
 endobj
 8 0 obj
@@ -115,7 +115,7 @@ stream
 0.12 0.14 0.17 rg BT /F1 10 Tf 48 95 Td (`TrajectoryLogger.start_episode\(s0\)` opens an episode. Each `log_step\(action, reward,) Tj ET
 0.12 0.14 0.17 rg BT /F1 10 Tf 48 81 Td (next_state\)` records one transition, and `end_episode\(\)` freezes the result into a) Tj ET
 0.12 0.14 0.17 rg BT /F1 10 Tf 48 67 Td (`Trajectory`. For T actions, a valid trajectory has T rewards and T+1 states. The logger) Tj ET
-0.40 0.45 0.50 rg BT /F1 8 Tf 48 28 Td (sustkever | Group 17 | Mission 06: Solution Report | Page 2) Tj ET
+0.40 0.45 0.50 rg BT /F1 8 Tf 48 28 Td (Sutskever | Group 17 | Mission 06: Solution Report | Page 2) Tj ET
 endstream
 endobj
 10 0 obj
@@ -169,7 +169,7 @@ stream
 0.12 0.14 0.17 rg BT /F1 10 Tf 48 95 Td (random deterministic trajectories checked against a reference detector, the required) Tj ET
 0.12 0.14 0.17 rg BT /F1 10 Tf 48 81 Td (three-state cycle, non-looping histories, critical logging, and halting the actual Part 1) Tj ET
 0.12 0.14 0.17 rg BT /F1 10 Tf 48 67 Td (agent.) Tj ET
-0.40 0.45 0.50 rg BT /F1 8 Tf 48 28 Td (sustkever | Group 17 | Mission 06: Solution Report | Page 3) Tj ET
+0.40 0.45 0.50 rg BT /F1 8 Tf 48 28 Td (Sutskever | Group 17 | Mission 06: Solution Report | Page 3) Tj ET
 endstream
 endobj
 12 0 obj
@@ -218,7 +218,7 @@ stream
 0.12 0.14 0.17 rg BT /F1 10 Tf 48 183 Td (Open `ps06_solution.ipynb` in a Python Jupyter environment and run all cells for the) Tj ET
 0.12 0.14 0.17 rg BT /F1 10 Tf 48 169 Td (integrated walkthrough. To use a real jump history, run the logger with `--jumps) Tj ET
 0.12 0.14 0.17 rg BT /F1 10 Tf 48 155 Td (path_to_jumps.csv`. The Markdown report and its PDF contain the same report text.) Tj ET
-0.40 0.45 0.50 rg BT /F1 8 Tf 48 28 Td (sustkever | Group 17 | Mission 06: Solution Report | Page 4) Tj ET
+0.40 0.45 0.50 rg BT /F1 8 Tf 48 28 Td (Sutskever | Group 17 | Mission 06: Solution Report | Page 4) Tj ET
 endstream
 endobj
 xref

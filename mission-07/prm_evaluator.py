@@ -5,7 +5,7 @@ Process Reward Model (PRM) Step Evaluator & Math-Shepherd Automated Supervision
 Starship Operational Unit: USSE Noosphere Bridge Crew
 Sector: SEC-07-SGR (Sagittarius A* Supermassive Black Hole)
 Subsystem 07: Gravitational Search Horizon & Process Reward Evaluator
-Officer: Sufyan Khalid - Squadron Sustkever
+Officer: Sufyan Khalid - Squadron Sutskever
 """
 
 import math
