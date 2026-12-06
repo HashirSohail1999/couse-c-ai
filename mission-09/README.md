@@ -12,6 +12,8 @@
 **Contributors:** Syed Hashir Sohail, Yasan Malik, Sufyan Khalid, Usman Tariq Qureshi  
 **Station assignments:** [Mission 09 roster](./mission-09-doc.md#1-squadron-roster--station-sign-off-table)
 
+**Solution report:** [Mission 09 results and reproduction commands](./05_solution_report.md)
+
 ---
 
 ## Mission Folder Structure & Role Deliverables
@@ -21,6 +23,7 @@ This repository folder contains the starter code, verification harnesses, and th
 ```text
 mission-09/
 ├── README.md                   <- Mission overview, checklist & Moodle PDF submission guide
+├── 05_solution_report.md       <- Solution summary, recorded results & reproduction commands
 ├── ps09_briefing.md            <- Full mission specification, mathematical equations & instructions
 ├── adaptive_rag_tpu_router.py  <- Part 1: Systems Architect (Adaptive RAG Complexity Router & TorchTPU Dispatcher)
 ├── crag_selfrag_protocol.py    <- Part 2: Protocol Officer (Corrective RAG Strip Filter & Self-RAG Scorer)
