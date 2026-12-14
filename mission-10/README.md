@@ -12,6 +12,8 @@
 **Contributors:** Syed Hashir Sohail, Yasan Malik, Sufyan Khalid, Usman Tariq Qureshi  
 **Station assignments:** [Mission 10 roster](./mission-10-doc.md#1-squadron-roster--station-sign-off-table)
 
+**Solution report:** [Markdown](./05_solution_report.md) · [PDF](./05_solution_report.pdf)
+
 ---
 
 ## Mission Folder Structure & Role Deliverables
